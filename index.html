@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dors - Rêve + | Collectif</title>
+    <style>
+        /* --- STYLES GÉNÉRAUX (Inspiré de AWGE & BH) --- */
+        :root {
+            --bg-color: #000000;
+            --text-color: #ffffff;
+            --accent-color: #555555;
+            --font-main: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-main);
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            text-transform: uppercase; /* Style Label/Streetwear */
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            background: rgba(0,0,0,0.8);
+            box-sizing: border-box;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            letter-spacing: -1px;
+        }
+
+        /* Menu Déroulant Artistes (Haut à gauche) */
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropbtn {
+            background: none;
+            border: 1px solid white;
+            color: white;
+            padding: 8px 15px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #111;
+            min-width: 200px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.5);
+            top: 100%;
+            left: 0;
+        }
+
+        .dropdown-content a {
+            color: white;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            font-size: 0.7rem;
+            border-bottom: 1px solid #222;
+        }
+
+        .dropdown-content a:hover { background-color: #222; }
+        .dropdown:hover .dropdown-content { display: block; }
+
+        /* Menu de droite (Inspiré de TDE) */
+        .main-menu {
+            display: flex;
+            gap: 30px;
+        }
+
+        .main-menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 12vw;
+            margin: 0;
+            line-height: 0.8;
+            font-weight: 900;
+        }
+
+        /* --- SECTION ARTISTES (Grille) --- */
+        .section-title {
+            text-align: center;
+            padding: 50px 0;
+            font-size: 2rem;
+            border-top: 1px solid #222;
+        }
+
+        .artists-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            width: 100%;
+        }
+
+        .artist-card {
+            height: 400px;
+            border: 1px solid #111;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            text-decoration: none;
+            color: white;
+        }
+
+        .artist-card:hover { background: #111; }
+        .artist-card h2 { font-size: 1.5rem; z-index: 2; }
+
+        /* --- FOOTER (Inspiré de BH) --- */
+        footer {
+            padding: 60px 40px;
+            font-size: 0.6rem;
+            color: #555;
+            text-align: center;
+            line-height: 2;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="dropdown">
+            <button class="dropbtn">ARTISTES ▾</button>
+            <div class="dropdown-content">
+                <a href="#artist-16">16</a>
+                <a href="#artist-budw">BUDw</a>
+                <a href="#artist-cpu">CPU_</a>
+                <a href="#artist-foleymingo">Foleymingo</a>
+                <a href="#artist-grit">Grit Wizard / Grit</a>
+                <a href="#artist-tomzair">Tomzair</a>
+                <a href="#artist-soze">The Söze</a>
+            </div>
+        </div>
+
+        <div class="logo">DORS - RÊVE +</div>
+
+        <div class="main-menu">
+            <a href="#">SHOP</a>
+            <a href="#">WATCH</a>
+            <a href="#">TOURS</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>DORS</h1>
+        <h1 style="color: #222;">RÊVE +</h1>
+    </section>
+
+    <div class="section-title">COLLECTIF</div>
+
+    <section class="artists-grid">
+        <a href="artist-16.html" class="artist-card"><h2>16</h2></a>
+        <a href="#" class="artist-card"><h2>BUDw</h2></a>
+        <a href="#" class="artist-card"><h2>CPU_</h2></a>
+        <a href="#" class="artist-card"><h2>Foleymingo</h2></a>
+        <a href="#" class="artist-card"><h2>Grit Wizard</h2></a>
+        <a href="#" class="artist-card"><h2>Tomzair</h2></a>
+        <a href="#" class="artist-card"><h2>The Söze</h2></a>
+    </section>
+
+    <footer>
+        <p>© 2026 DORS - RÊVE + ENTERTAINMENT. ALL RIGHTS RESERVED. <br>
+        LISTEN | SHOP | WATCH | CREDITS | TOUR</p>
+    </footer>
+
+</body>
+</html>
